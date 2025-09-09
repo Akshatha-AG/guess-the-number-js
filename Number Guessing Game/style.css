@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding:0px;
+    text-align: center;
+    
+}
+
+body{
+    margin: 30px;
+    background-color: rgb(171, 231, 211);
+    
+}
+
+h1{
+    color: rgba(13, 22, 48, 0.834);
+    font-size: 50px;
+    text-shadow: 40px snow;
+    text-decoration: dashed;
+    margin-bottom: 35px;
+}
+
+h2{
+    color: rgba(244, 123, 36, 0.768);
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+input{
+    font-size: 25px;
+    color: blanchedalmond;
+    background-color: rgb(32, 5, 32);
+    margin-bottom: 30px;
+
+}
+
+#submit{
+    font-size: 25px;
+    text-align: center;
+    background-color: rgb(11, 11, 11);
+    color:rgba(253, 253, 254, 0.834); 
+    height: 50px;
+    width: 100px;
+    
+}
+
+#content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
